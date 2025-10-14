@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Formulario de registro</title>
+</head>
+<body>
+    <h1>¡Regístrate y únete a la comunidad!</h1>
+
+   <div>
+        <form>
+            <label for="nombre">Nombre:</label>
+            <input type="text" name="nombre"><br><br>
+        
+            <label>Apellido:</label>
+            <input type="text" name="apellido"><br><br>
+
+            <label>Contraseña:</label>
+            <input type="password" name="contraseña"><br><br>
+
+            <label>Confirmar Contraseña:</label>
+            <input type="password" name="confirmar"><br><br>
+
+            <label>Fecha de Nacimiento:</label>
+            <input type="date" name="fecha"><br><br>
+
+            <label>Género:</label>
+            <input type="radio" name="genero" value="masculino"> Masculino
+            <input type="radio" name="genero" value="femenino"> Femenino
+            <input type="radio" name="genero" value="nodice"> Prefiero no decir<br><br>
+
+            <input type="checkbox" name="boletín"> Suscríbete a nuestro boletín de noticias<br><br>
+
+            <label>Una descripción de mí mismo:</label><br>
+            <textarea name="descripción" rows="4" cols="40"></textarea><br><br>
+
+            <label>Selecciona tus intereses:</label><br>
+            <select name="intereses" size="4" multiple>
+                <option value="música">Música</option>
+                <option value="deportes">Deportes</option>
+                <option value="viajes">Viajes</option>
+                <option value="tecnología">Tecnología</option>
+            </select><br><br>
+
+            <input type="submit" value="¡Registrarse!">
+        </form>
+   </div>
+</body>
+</html>
